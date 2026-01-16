@@ -1,5 +1,3 @@
-# London-Bridge-Graphics-
-
 # London Bridge Graphics
 
 A 2D OpenGL/GLUT graphics project that renders an animated scenic view around a bridge (London Bridge themed). The scene includes animated elements such as clouds, airplane, sun, rotating bridge/bridge halves, ships, windmill blades, cars/traffic, raining effects, and day/night mode. This project is implemented in C++ using the legacy OpenGL immediate mode and GLUT.
